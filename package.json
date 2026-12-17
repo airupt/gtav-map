@@ -1,0 +1,25 @@
+{
+  "name": "gtav-map",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Full-screen 3D GTA V map viewer for the browser, with streamed detail, time of day, weather, shadows and night lights.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "vite build && wrangler deploy",
+    "postinstall": "node scripts/copy-decoders.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.4",
+    "wrangler": "^4.175.0"
+  },
+  "engines": {
+    "node": ">=22.19"
+  }
+}
